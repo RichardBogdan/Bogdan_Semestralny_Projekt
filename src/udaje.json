@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Deti",
+    "slug": "deti",
+    "image": "baby_happy.jpg",
+    "bg_image": "repeating_backg_kids",
+    "description": "Tu nájdete rady o výchove, problémoch a starostiach s deťmi od 0 do 12 rokov.",
+    "articles": [
+      {
+        "slug": "prve-slova",
+        "title": "Prvé slová",
+        "image": "baby_mad.jpg",
+        "description": "Moje dieťa má 2 roky a nie som si istá, či dostatočne rozpráva.",
+        "content": [
+          { "type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat." },
+          { "type": "image", "value": "", "alt": "" },  
+          { "type": "text", "value": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum." }
+        ]
+      },
+      {
+        "slug": "ako-uspat-batola",
+        "title": "Ako uspať batoľa",
+        "image": "baby_sleep.jpg",
+        "description": "Každý večer je to boj a my sme z toho obaja vyčerpaní.",
+        "content": [
+          { "type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet." },
+          { "type": "image", "value": "", "alt": "" },  
+          { "type": "text", "value": "Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra." },
+          { "type": "text", "value": "Curabitur sodales ligula in libero. Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor." }
+        ]
+      },
+      {
+        "slug": "vyberave-jedlo",
+        "title": "Dieťa nechce jesť",
+        "image": "baby_food.jpg",
+        "description": "Naše dieťa odmieta skoro všetko okrem rožkov. Je to normálne?",
+        "content": [
+          { "type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi." },
+          { "type": "image", "value": "", "alt": "" },
+          { "type": "text", "value": "Non gravida pede sem sit amet lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Tínedžeri",
+    "slug": "teen",
+    "image": "teen_happy.jpg",
+    "bg_image": "repeating_backg_teens",
+    "description": "Tu nájdete rady o výchove a komunikácii s tínedžermi vo veku 13 až 19 rokov.",
+    "articles": [
+      {
+        "slug": "ako-sa-rozpravat-s-tinedzerom",
+        "title": "Ako sa rozprávať s tínedžerom",
+        "image": "teen_talk.jpg",
+        "description": "Syn mi na všetko odpovedá jedným slovom a zatvára sa v izbe.",
+        "content": [
+          { "type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue." },
+          { "type": "image", "value": "", "alt": "" },
+          { "type": "text", "value": "Curabitur ullamcorper ultricies nisi. Nam eget dui. Etiam rhoncus. Maecenas tempus, tellus eget condimentum rhoncus, sem quam semper libero, sit amet adipiscing sem neque sed ipsum." }
+        ]
+      },
+      {
+        "slug": "socialne-siete",
+        "title": "Sociálne siete a telefón",
+        "image": "teen_phone.jpg",
+        "description": "Dcéra je na telefóne celé hodiny. Kde je hranica?",
+        "content": [
+          { "type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam quam nunc, blandit vel, luctus pulvinar, hendrerit id, lorem. Maecenas nec odio et ante tincidunt tempus." },
+          { "type": "image", "value": "", "alt": "" },
+          { "type": "text", "value": "Donec vitae sapien ut libero venenatis faucibus. Nullam quis ante. Etiam sit amet orci eget eros faucibus tincidunt. Duis leo. Sed fringilla mauris sit amet nibh." },
+          { "type": "text", "value": "Donec sodales sagittis magna. Sed consequat, leo eget bibendum sodales, augue velit cursus nunc, quis gravida magna mi a libero." }
+        ]
+      },
+      {
+        "slug": "skola-a-stres",
+        "title": "Škola a stres",
+        "image": "teen_school.jpg",
+        "description": "Blíži sa maturita a naše dieťa je pod veľkým tlakom.",
+        "content": [
+          { "type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce vulputate eleifend sapien. Vestibulum purus quam, scelerisque ut, mollis sed, nonummy id, metus." },
+          { "type": "image", "value": "", "alt": "" },
+          { "type": "text", "value": "Nullam accumsan lorem in dui. Cras ultricies mi eu turpis hendrerit fringilla. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Okolo 20 rokov",
+    "slug": "dospeli",
+    "image": "adult_happy.jpg",
+    "bg_image": "repeating_backg_young_adults",         
+    "description": "Tu nájdete rady pre rodičov detí, ktoré už vyrástli a idú si vlastnou cestou.",
+    "articles": [
+      {
+        "slug": "sahovanie-na-vysoku",
+        "title": "Dieťa sa sťahuje na vysokú",
+        "image": "adult_moving.jpg",
+        "description": "Dcéra odchádza do iného mesta a my si neviem predstaviť, že bude preč.",
+        "content": [
+          { "type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In ac felis quis tortor malesuada pretium. Pellentesque auctor neque nec urna. Proin sapien ipsum, porta a, auctor quis, euismod ut, mi." },
+          { "type": "image", "value": "", "alt": "" },
+          { "type": "text", "value": "Aenean viverra rhoncus pede. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Ut non enim eleifend felis pretium feugiat." }
+        ]
+      },
+      {
+        "slug": "financna-samostatnost",
+        "title": "Finančná samostatnosť",
+        "image": "adult_money.jpg",
+        "description": "Ako naučiť dospelé dieťa hospodáriť s peniazmi, bez toho, aby sme ho kontrolovali.",
+        "content": [
+          { "type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus quis mi. Phasellus a est. Phasellus magna. In hac habitasse platea dictumst. Curabitur at lacus ac velit ornare lobortis." },
+          { "type": "image", "value": "", "alt": "" },
+          { "type": "text", "value": "Curabitur a felis in nunc fringilla tristique. Morbi mattis ullamcorper velit. Phasellus gravida semper nisi. Nullam vel sem. Pellentesque libero tortor, tincidunt et, tincidunt eget, semper nec, quam." },
+          { "type": "text", "value": "Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci." }
+        ]
+      },
+      {
+        "slug": "ako-pustit-dieta",
+        "title": "Ako pustiť dospelé dieťa",
+        "image": "adult_family.jpg",
+        "description": "Naučiť sa byť rodičom, ktorý radí, ale nerozhoduje.",
+        "content": [
+          { "type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum." },
+          { "type": "image", "value": "", "alt": "" },
+          { "type": "text", "value": "Nullam tincidunt adipiscing enim. Phasellus tempus. Proin viverra, ligula sit amet ultrices semper, ligula arcu tristique sapien, a accumsan nisi mauris ac eros." }
+        ]
+      }
+    ]
+  }
+]

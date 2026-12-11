@@ -7,15 +7,44 @@ const router = createRouter({
     {
       path: '/',
       name: 'home',
+      props: true,
       component: HomeView,
     },
     {
-      path: '/about',
-      name: 'about',
-      // route level code-splitting
-      // this generates a separate chunk (About.[hash].js) for this route
-      // which is lazy-loaded when the route is visited.
+      path: '/aboutUs',
+      name: 'aboutUs',
+      props: true,
       component: () => import('../views/AboutView.vue'),
+    },
+    {
+      path: '/blog',
+      name: 'blog',
+      props: true,
+      component: () => import('../views/BlogView.vue'),
+    },
+    {
+      path: '/blog/:category',
+      name: 'blogCategory',
+      props: true,
+      component: () => import('../views/BlogCategoryView.vue'),
+    },
+    {
+      path: '/blog/:category/:details',
+      name: 'blogCategoryPath',
+      props: true,
+      component: () => import('../views/BlogCategoryDetailsView.vue'),
+    },
+    {
+      path: '/profile',
+      name: 'profile',
+      props: true,
+      component: () => import('../views/ProfileView.vue'),
+    },
+    {
+      path: '/profile/:slug',
+      name: 'profileChange',
+      props: true,
+      component: () => import('../views/ProfileChange.vue'),
     },
   ],
 })

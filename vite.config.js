@@ -8,7 +8,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 export default defineConfig({
   base: '/Bogdan_Semestralny_Projekt/',
-  plugins: [
+  plugins: [ 
     vue(),
     vueDevTools(),
   ],
@@ -18,3 +18,4 @@ export default defineConfig({
     },
   },
 })
+//s

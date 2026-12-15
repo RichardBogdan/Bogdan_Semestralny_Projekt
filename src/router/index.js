@@ -1,51 +1,50 @@
-import { createRouter, createWebHistory } from 'vue-router'
-import HomeView from '../views/HomeView.vue'
+import { createRouter, createWebHashHistory } from 'vue-router'
+import HomeView from '@/views/HomeView.vue'
 
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
+  history: createWebHashHistory(),
   routes: [
-    {
-      path: '/',
-      name: 'home',
-      props: true,
-      component: HomeView,
+    { 
+      path: '/', 
+      name: 'home', 
+      component: HomeView 
     },
-    {
-      path: '/aboutUs',
-      name: 'aboutUs',
-      props: true,
-      component: () => import('../views/AboutView.vue'),
+    { 
+      path: '/about', 
+      name: 'about', 
+      component: () => import('@/views/AboutView.vue') 
     },
-    {
-      path: '/blog',
-      name: 'blog',
-      props: true,
-      component: () => import('../views/BlogView.vue'),
+    { 
+      path: '/blog', 
+      name: 'blog', 
+      component: () => import('@/views/BlogView.vue') 
     },
     {
       path: '/blog/:category',
       name: 'blogCategory',
+      component: () => import('@/views/BlogCategoryView.vue'),
       props: true,
-      component: () => import('../views/BlogCategoryView.vue'),
     },
     {
-      path: '/blog/:category/:details',
-      name: 'blogCategoryPath',
+      path: '/blog/:category/:slug',
+      name: 'blogArticle',
+      component: () => import('@/views/BlogCategoryDetailsView.vue'),
       props: true,
-      component: () => import('../views/BlogCategoryDetailsView.vue'),
     },
-    {
-      path: '/profile',
-      name: 'profile',
-      props: true,
-      component: () => import('../views/ProfileView.vue'),
+    { 
+      path: '/profile', 
+      name: 'profile', 
+      component: () => import('@/views/ProfileView.vue') 
     },
-    {
-      path: '/profile/:slug',
-      name: 'profileChange',
-      props: true,
-      component: () => import('../views/ProfileChange.vue'),
+    { 
+      path: '/profile/edit', 
+      name: 'profileEdit', 
+      component: () => import('@/views/ProfileChangeView.vue') 
     },
+    { 
+      path: '/:pathMatch(.*)*', 
+      name: 'notFound', 
+      component: () => import('@/views/NotFoundView.vue') },
   ],
 })
 

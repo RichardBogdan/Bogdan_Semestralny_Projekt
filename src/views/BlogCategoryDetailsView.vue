@@ -1,5 +1,6 @@
 <script setup>
 import { computed } from 'vue'
+import { useRouter } from 'vue-router'
 import ArticleContent from '@/components/ArticleContent.vue'
 import BreadcrumbNav from '@/components/BreadcrumbNav.vue'
 import CommentForm from '@/components/CommentForm.vue'
@@ -16,6 +17,7 @@ const props = defineProps({
   slug: { type: String, required: true },
 })
 
+const router = useRouter()
 const articles = useArticlesStore()
 const favorites = useFavoritesStore()
 const commentsStore = useCommentsStore()
@@ -31,6 +33,14 @@ const breadcrumb = computed(() => [
   { label: category.value.name, to: { name: 'blogCategory', params: { category: props.category } } },
   { label: article.value.title },
 ])
+
+function removeArticle() {
+  if (!window.confirm('Naozaj chcete zmazať tento článok?')) return
+  if (favorites.isFavorite(key.value)) favorites.toggle(key.value)
+  commentsStore.removeArticleComments(key.value)
+  articles.removeArticle(props.category, props.slug)
+  router.push({ name: 'blogCategory', params: { category: props.category } })
+}
 
 function addComment(text) {
   commentsStore.addComment(key.value, profile.name, text)
@@ -48,8 +58,13 @@ function addComment(text) {
 
     <img class="hero" :src="getImage(article.image)" :alt="article.title" />
     <p class="muted">{{ article.description }}</p>
+    <p v-if="article.author" class="muted">Autor: {{ article.author }}</p>
 
     <ArticleContent :blocks="article.content" />
+
+    <button v-if="article.own" type="button" class="btn btn--light delete-btn" @click="removeArticle">
+      Zmazať článok
+    </button>
 
     <section class="comments">
       <h2>Komentáre ({{ comments.length }})</h2>
@@ -75,5 +90,6 @@ function addComment(text) {
 <style scoped>
 .article-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
 .hero { width: 100%; max-height: 360px; object-fit: cover; border-radius: 10px; margin: 0.5rem 0 1rem; }
+.delete-btn { margin-top: 1rem; }
 .comments { margin-top: 2rem; border-top: 1px solid #d9d9e6; padding-top: 0.5rem; }
 </style>

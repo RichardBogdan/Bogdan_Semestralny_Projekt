@@ -20,5 +20,9 @@ export const useCommentsStore = defineStore('comments', () => {
     byArticle.value[articleKey] = getComments(articleKey).filter((c) => c.id !== id)
   }
 
-  return { byArticle, getComments, addComment, removeComment }
+  function removeArticleComments(articleKey) {
+    byArticle.value[articleKey] = []
+  }
+
+  return { byArticle, getComments, addComment, removeComment, removeArticleComments }
 })

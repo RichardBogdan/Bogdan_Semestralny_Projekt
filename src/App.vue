@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import { RouterView, useRoute } from 'vue-router'
 import AppNavigation from '@/components/AppNavigation.vue'
+import AppFooter from './components/AppFooter.vue'
 import { useArticlesStore } from '@/stores/articles'
 import { useProfileStore } from '@/stores/profile'
 import { getImage } from '@/utils/images'
@@ -24,6 +25,7 @@ const backgroundStyle = computed(() => {
       <RouterView />
     </div>
   </main>
+  <AppFooter />
 </template>
 
 <style scoped>

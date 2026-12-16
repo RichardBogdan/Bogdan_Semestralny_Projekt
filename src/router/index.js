@@ -19,6 +19,11 @@ const router = createRouter({
       name: 'blog', 
       component: () => import('@/views/BlogView.vue') 
     },
+    { 
+      path: '/blog/new', 
+      name: 'newArticle', 
+      component: () => import('@/views/NewArticleView.vue') 
+    },
     {
       path: '/blog/:category',
       name: 'blogCategory',

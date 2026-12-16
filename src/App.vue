@@ -45,4 +45,4 @@ const backgroundStyle = computed(() => {
 @media (max-width: 900px) {
   .page__content { width: 100%; border: none; }
 }
-</style>//
+</style>

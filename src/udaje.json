@@ -58,7 +58,7 @@
         "description": "Syn mi na všetko odpovedá jedným slovom a zatvára sa v izbe.",
         "content": [
           {"type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus viverra nulla ut metus varius laoreet. Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue."},
-          {"type": "image", "value": "teen_talk.jpg", "alt": "Mama sa rozpráva s tínedžerom"},
+          {"type": "image", "value": "teen_talk2.jpg", "alt": "Mama sa rozpráva s tínedžerom"},
           {"type": "text", "value": "Curabitur ullamcorper ultricies nisi. Nam eget dui. Etiam rhoncus. Maecenas tempus, tellus eget condimentum rhoncus, sem quam semper libero, sit amet adipiscing sem neque sed ipsum."}
         ]
       },
@@ -69,7 +69,7 @@
         "description": "Dcéra je na telefóne celé hodiny. Kde je hranica?",
         "content": [
           {"type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam quam nunc, blandit vel, luctus pulvinar, hendrerit id, lorem. Maecenas nec odio et ante tincidunt tempus."},
-          {"type": "image", "value": "teen_phone.jpg", "alt": "Tínedžerka s telefónom v ruke"},
+          {"type": "image", "value": "teen_phone2.jpg", "alt": "Tínedžerka s telefónom v ruke"},
           {"type": "text", "value": "Donec vitae sapien ut libero venenatis faucibus. Nullam quis ante. Etiam sit amet orci eget eros faucibus tincidunt. Duis leo. Sed fringilla mauris sit amet nibh."},
           {"type": "text", "value": "Donec sodales sagittis magna. Sed consequat, leo eget bibendum sodales, augue velit cursus nunc, quis gravida magna mi a libero."}
         ]
@@ -81,7 +81,7 @@
         "description": "Blíži sa maturita a naše dieťa je pod veľkým tlakom.",
         "content": [
           {"type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce vulputate eleifend sapien. Vestibulum purus quam, scelerisque ut, mollis sed, nonummy id, metus."},
-          {"type": "image", "value": "teen_stress_school.jpg", "alt": "Študentka sa učí a je pod tlakom"},
+          {"type": "image", "value": "teen_school_stress2.jpg", "alt": "Študentka sa učí a je pod tlakom"},
           {"type": "text", "value": "Nullam accumsan lorem in dui. Cras ultricies mi eu turpis hendrerit fringilla. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae."}
         ]
       }
@@ -102,7 +102,7 @@
         "description": "Dcéra odchádza do iného mesta a my si neviem predstaviť, že bude preč.",
         "content": [
           {"type": "text", "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In ac felis quis tortor malesuada pretium. Pellentesque auctor neque nec urna. Proin sapien ipsum, porta a, auctor quis, euismod ut, mi."},
-          {"type": "image", "value": "young_adult_moving.jpg", "alt": "Mladý muž nesie krabice pri sťahovaní"},
+          {"type": "image", "value": "young_adult_schoolfriends.jpg", "alt": "Mladý muž nesie krabice pri sťahovaní"},
           {"type": "text", "value": "Aenean viverra rhoncus pede. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Ut non enim eleifend felis pretium feugiat."}
         ]
       },
